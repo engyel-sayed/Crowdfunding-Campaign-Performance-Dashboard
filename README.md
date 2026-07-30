@@ -8,8 +8,8 @@ The pipeline involved combining, cleaning, and transforming **two separate CSV d
 ---
 
 ## 📊 Executive Summary & Key KPIs
-- **Total Projects (#project):** 379K+
-- **Total Backers (#backers):** 40M+
+- **Total Projects:** 379K+
+- **Total Backers:** 40M+
 - **Total Pledged Amount:** $2.64 Billion
 - **Total Funding Goal:** $18.58 Billion
 
@@ -17,17 +17,13 @@ The pipeline involved combining, cleaning, and transforming **two separate CSV d
 
 ## 🔍 Key Dashboard Highlights
 
-1. **Project Outcome Analysis (`project by state`):**
-   - Categorizes projects into *Failed*, *Successful*, *Canceled*, *Undefined*, *Live*, and *Suspended* to understand campaign success rates.
+1. **Project Outcome Analysis**
 
-2. **Category Distribution (`project by main category`):**
-   - Tree-map visual highlighting domain dominance across categories such as **Film & Video**, **Music**, **Publishing**, **Games**, **Technology**, **Design**, and **Food**.
+2. **Category Distribution**
 
-3. **Global Funding Map (`Total pledged by country`):**
-   - Geographical map tracking pledged funding volume across countries, highlighting top funding regions.
+3. **Global Funding Map**
 
-4. **Historical Timeline Trends (`project by Year`):**
-   - Line chart displaying campaign volume fluctuations from **2009 to 2018**, identifying peak campaign growth years.
+4. **Historical Timeline Trends**
 
 ---
 
